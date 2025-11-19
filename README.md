@@ -1,5 +1,8 @@
 # The Dragon News
 
+
+The Dragon News is a modern, reliable news platform delivering fast, accurate, and engaging stories from around the world. From breaking headlines to in-depth analysis, it keeps readers informed with trusted reporting, smart insights, and a smooth reading experience.
+
 ---
 
 ## Technologies Used
